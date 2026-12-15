@@ -1,0 +1,9 @@
+{
+  "name": "soft-queen-0c3d",
+  "compatibility_date": "2026-12-13",
+  "workers_dev": false,
+  "assets": {
+    "directory": "./dist"
+  },
+  "previews": {}
+}
